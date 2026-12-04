@@ -102,3 +102,8 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de Programaci
 | [ArrayOperaciones](Tema7/ArrayOperaciones.java) | Programa de java que lee 10 números por teclado, los almacena en un array y muestrs la suma, resta, multiplicación y división de todos. |
 | [ArraySumPares](Tema7/ArraySumPares.java) | Programa de java que rellena un array con los 100 primeros números pares y muestra su suma. |
 | [ArrayMedia](Tema7/ArrayMedia.java) | Programa de java que lee 10 números por teclado, los almacena en un array y muestra la media. |
+| [ArrayOrdenado](Tema7/ArrayOrdenado.java) | Programa de java que lee 10 números por teclado, los almacena en un array y los ordena de forma ascendente. |
+| [ArrayMostrar10](Tema7/ArrayMostrar10.java) | Programa de java que lee 10 números por teclado, 5 para un array y 5 para otro array distinto y un tercer array donde se almacenan los dos array anteriores y muestra 10 números en pantalla mediante este último array. |
+| [ArrayMultiplicarX2](Tema7/ArrayMultiplicarX2.java) | Programa de java que lee 5 números por teclado, los copia a otro array multiplicados por 2 y muestra el segundo array. |
+| [ArrayMostrarX2Ordenado](Tema7/ArrayMostrarX2Ordenado.java) | Programa de java que lee 5 números por teclado, los copia a otro array multiplicados por 2 y los muestra todos ordenados usando un tercer array. |
+| [ArrayOrdenado](Tema7/ArrayOrdenado.java) | Programa de java que mediante un array almacene números tanto positivos como negativos y losmuestre ordenados. |
