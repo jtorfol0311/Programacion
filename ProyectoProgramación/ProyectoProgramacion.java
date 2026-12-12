@@ -2,6 +2,7 @@ import java.util.Scanner;
 
 public class ProyectoProgramacion {
     public static void main(String[] args){
+        // Se almacenan las preguntas, las posibles respuestas y las respuestas correctas.
         String[] preguntas = {"1. ¿En qué año ganó España su primer Mundial?", 
                               "2. ¿Cuántos jugadores tiene un equipo en el campo al comenzar un partido?", 
                               "3. ¿Qué selección ha ganado más Mundiales masculinos?", 
@@ -26,12 +27,15 @@ public class ProyectoProgramacion {
         char[] respuestasCorrectas = {'c', 'd', 'b', 'a', 'b', 'c', 'a', 'd', 'b', 'c'};
         char[] respuestaUsuario = new char[preguntas.length];
         boolean[] partidaAnterior = {false};
+        // Se llama al menú principal para iniciar el programa.
         mostrarMenu(preguntas, respuestas, respuestasCorrectas, respuestaUsuario, partidaAnterior);
     }
+    // Muestra el menú principal y permite elegir qué acción realizar.
     public static void mostrarMenu(String[] preguntas, String[][] respuestas, char[] respuestasCorrectas, char[] respuestaUsuario, boolean[] partidaAnterior){
         int opcion;
         String continuar;
         Scanner sc = new Scanner(System.in);
+        // El menú se repite hasta que el usuario elige salir.
         do {
             System.out.println("     Bienvenido al test de futbol");
             System.out.println("========================================");
@@ -43,16 +47,20 @@ public class ProyectoProgramacion {
             System.out.println("4. Salir");
             opcion = sc.nextInt();
             System.out.println();
+            // Se comprueba la opción seleccionada por el usuario.
             switch (opcion){
+                // Muestra las instrucciones del juego.
                 case 1:
                     mostrarInstrucciones();
                     System.out.println("Pulsa ENTER para continuar");
                     sc.nextLine();
                     continuar = sc.nextLine();
                     break;
+                // Inicia una nueva partida.
                 case 2:
                     comenzarTest(preguntas, respuestas, respuestasCorrectas, respuestaUsuario, partidaAnterior);
                     break;
+                // Muestra el resultado de la partida anterior.
                 case 3:
                     if(partidaAnterior[0]){
                         int aciertos = contarAciertos(respuestaUsuario, respuestasCorrectas);
@@ -64,6 +72,7 @@ public class ProyectoProgramacion {
                         System.out.println("No se ha realizado ninguna partida anteriormente");
                     }
                     break;
+                // Finaliza el programa.
                 case 4:
                     System.out.println("Gracias por hacer el test, adios");
                     break;
@@ -72,6 +81,7 @@ public class ProyectoProgramacion {
             }
         } while(opcion != 4);
     }
+    // Explica al usuario las normas y el funcionamiento del test.
     public static void mostrarInstrucciones(){
         System.out.println("========== INSTRUCCIONES ==========");
         System.out.println("1. El test consta de 10 preguntas sobre fútbol.");
@@ -84,18 +94,22 @@ public class ProyectoProgramacion {
         System.out.println("===================================");
         System.out.println();
     }
+    // Presenta las preguntas, recoge las respuestas y muestra el resultado final.
     public static void comenzarTest(String[] preguntas, String[][] respuestas, char[] respuestasCorrectas, char[] respuestaUsuario, boolean[] partidaAnterior){
         String letra;
         char respuesta;
         String continuar;
         Scanner sc = new Scanner(System.in);
+        // Se recorren todas las preguntas del test.
         for(int i = 0; i < preguntas.length; i++){
             System.out.println(preguntas[i]);
             for(int j = 0; j < respuestas[i].length; j++){
+                // Se muestran las cuatro opciones disponibles para cada pregunta.
                 System.out.println(respuestas[i][j]);
             }
             System.out.println("respuesta: ");
             letra = sc.next();
+            // Se comprueba que el usuario introduzca una respuesta válida.
             while(letra.length() != 1 || (letra.toLowerCase().charAt(0) != 'a' && letra.toLowerCase().charAt(0) != 'b' && letra.toLowerCase().charAt(0) != 'c' &&
                   letra.toLowerCase().charAt(0) != 'd')) {
                 System.out.println("La respuesta introducida no es valida");
@@ -103,26 +117,33 @@ public class ProyectoProgramacion {
                 letra = sc.next();
             }
             respuesta = letra.toLowerCase().charAt(0);
+            // Se almacena la respuesta introducida por el usuario.
             respuestaUsuario[i] = respuesta;
         }
         partidaAnterior[0] = true;
+        // Se calcula el número de respuestas correctas de la partida.
         int aciertos = contarAciertos(respuestaUsuario, respuestasCorrectas);
         mostrarResultado(aciertos, respuestasCorrectas);
         System.out.println("Pulsa ENTER para continuar");
         sc.nextLine();
         continuar = sc.nextLine();
     }
+    // Compara las respuestas del usuario con las correctas y devuelve los aciertos.
     public static int contarAciertos(char[] respuestaUsuario, char[] respuestaCorrecta){
         int aciertos = 0;
+        // Se recorren las respuestas para comprobar cuáles son correctas.
         for(int i = 0; i < respuestaCorrecta.length; i++){
+            // Se comprueba si la respuesta del usuario coincide con la correcta.
             if(respuestaUsuario[i] == respuestaCorrecta[i]){
                 aciertos++;
             }
         }
         return aciertos;
     }
+    // Calcula y muestra el número de aciertos y fallos obtenidos en la partida.
     public static void mostrarResultado(int aciertos, char[] respuestaCorrecta){
         int fallos;
+        // Se calculan los fallos restando los aciertos al total de preguntas.
         fallos = respuestaCorrecta.length - aciertos;
         System.out.println();
         System.out.println("Aciertos: " + aciertos);
