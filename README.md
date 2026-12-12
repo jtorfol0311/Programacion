@@ -112,4 +112,4 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de Programaci
 
 | Proyecto | Descripcion |
 | :----|:----- |
-| [ProyectoProgramacion](ProyectoProgramacion/ProyectoProgramacion.java) | Crear un pequeño concurso de preguntas tipo test. Las preguntas y respuestas estarán almacenadas en arrays. El programa debe presentar las preguntas, recoger las respuestas, contabilizar los aciertos y calcular la puntuación final. |
+| [ProyectoProgramacion](ProyectoProgramación/ProyectoProgramacion.java) | Crear un pequeño concurso de preguntas tipo test. Las preguntas y respuestas estarán almacenadas en arrays. El programa debe presentar las preguntas, recoger las respuestas, contabilizar los aciertos y calcular la puntuación final. |
