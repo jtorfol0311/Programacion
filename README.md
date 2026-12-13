@@ -125,6 +125,12 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de Programaci
 | [TiendaComestibles](Tema7/TiendaComestibles.java) | Programa de java que gestiona los datos de stock de una tienda de comestibles, que recoge el nombre del producto, precio, cantidad en stock. La tienda dispone de 10 productos distintos. |
 | [NotasClase](Tema7/NotasClase.java) | Programa de java que gestiona las notas de una clase de 20 alumnos de los cuales sabemos el nombre y la nota. |
 
+## Tema 8 - Matrices Multidimensionales
+
+| Ejercicios | Descripcion |
+| :----|:----- |
+| [](Tema8/.java) | Programa de java que  |
+
 ## Proyecto de programacion de la primera evaluacion
 
 | Proyecto | Descripcion |
