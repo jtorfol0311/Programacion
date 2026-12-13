@@ -22,6 +22,7 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de Programaci
 | [Ejercicio2](Tema2/Ejercicio2T2.java) | Programa de java que calcula el volumen de un cono. |
 | [Ejercicio3](Tema2/Ejercicio3T2.java) | Programa de java que calcula el paso de megabytes a kilobytes. |
 | [Ejercicio4](Tema2/Ejercicio4T2.java) | Programa de java que calcula el paso de kilobytes a megabytes. |
+| [Ejercicio5](Tema2/Ejercicio5T2.java) | Programa de java que dado un número desde teclado compuesto por ceros y unos con 8 cifras como máximo, muestra su valor correspondiente decimal. |
 | [EjerciciosEvaluarExpresiones](Tema2/EjerciciosEvaluarExpresiones) | Programas de java que evaluan expresiones. |
 
 ## TEMA 3 - Selecciones
