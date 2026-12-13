@@ -46,7 +46,7 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de Programaci
 
 | Ejercicios | Descripcion |
 | :----|:----- |
-| [Baraja](Tema4/baraja.java) | Programa de java que te que muestre al azar el nombre de una carta de la baraja francesa. |
+| [Baraja](Tema4/baraja.java) | Programa de java que muestre al azar el nombre de una carta de la baraja francesa. |
 | [Quiniela](Tema4/quiniela.java) | Programa de java que rellenar una quiniela al azar. |
 | [PalabraFormada](Tema4/palabraformada.java) | Programa de java que escribe una palabra formada por 5 caracteres alfabéticos aleatorios en mayúsculas y minusculas. |
 | [Caracteres](Tema4/caracteres.java) | Programa de java que muestre una línea con 5 caracteres. El carácter con el que se pinta esa línea se elige de forma aleatoria entre #,$,€,&. |
