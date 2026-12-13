@@ -77,6 +77,12 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de Programaci
 | [RectanguloAsterisco](Tema5/RectanguloAsterisco.java) | Programa de java que pide al usuario el número de filas y columnas y dibuja un rectángulo de asteriscos. |
 | [CuadradoNumerico](Tema5/CuadradoNumerico.java) | Programa de java que pide un número N y muestra un cuadrado de N filas y N columnas con números del 1 al N en cada fila. |
 | [MatrizNumero](Tema5/MatrizNumero.java) | Programa de java que pide el número de filas y columnas y muestra una matriz en la que cada posición contenga el número de su fila multiplicado por el número de su columna. |
+| [Contadores](Tema5/Contadores.java) | Programa de java que lee los caracteres de una cadena de caracteres y nos muestra el número de caracteres leídos que son vocales. |
+| [Acumuladores](Tema5/Acumuladores.java) | Programa de java que lee números reales positivos, mientras no se introduzca un cero y muestra la suma y la media aritmética de los números introducidos. |
+| [Interruptores](Tema5/Interruptores.java) | Programa de java que lee una secuencia de números hasta que se introduzca el número 27 y posteriormente muestra por pantalla si leyó o no el número 14, alguna vez. |
+| [CalcularFactorial](Tema5/CalcularFactorial.java) | Programa de java que calcula el factorial de un número entero positivo N leído desde teclado. |
+| [NumeroFactorial](Tema5/NumeroFactorial.java) | Programa de java que pide un número entero positivo por teclado y que muestra los números desde el 1 al número introducido junto con su factorial. |
+| [BuclesAnidados](Tema5/BuclesAnidados.java) | Programa de java que calcula los números primos entre M y N. Siendo M y N  números introducidos por el usuario. |
 
 ## Tema 6 - Metodos
 
