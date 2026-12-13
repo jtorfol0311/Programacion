@@ -108,6 +108,9 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de Programaci
 | [ArrayMostrarX2Ordenado](Tema7/ArrayMostrarX2Ordenado.java) | Programa de java que lee 5 números por teclado, los copia a otro array multiplicados por 2 y los muestra todos ordenados usando un tercer array. |
 | [ArrayOrdenado](Tema7/ArrayOrdenado.java) | Programa de java que mediante un array almacene números tanto positivos como negativos y losmuestre ordenados. |
 | [ArrayBuscarNumero](Tema7/ArrayBuscarNumero.java) | Programa de java que rellena un array con 20 números y luego busca un número concreto. |
+| [CadenaReverasa](Tema7/CadenaReversa.java) | Programa de java que lee una cadena y la muestra al revés. |
+| [CadenaVocales](Tema7/CadenaVocales.java) | Programa de java que lee una cadena y dice cuantas vocales hay. |
+| [CadenaMayusculas](Tema7/CadenaMayusculas.java) | Programa de java que lee una cadena y dice cuantas mayúsculas hay. |
 
 
 ## Proyecto de programacion de la primera evaluacion
