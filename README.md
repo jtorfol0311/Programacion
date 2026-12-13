@@ -129,7 +129,21 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de Programaci
 
 | Ejercicios | Descripcion |
 | :----|:----- |
-| [](Tema8/.java) | Programa de java que  |
+| [MostrarRellenarArrayM](Tema8/MostrarRellenarArrayM.java) | Programa de java que solicita al usuario las dimensiones de una matriz bidimensional de números enteros. A continuación, pedira los valores de cada posición y muestra la matriz completa por pantalla. |
+| [SumarElementos](Tema8/SumarElementos.java) | Programa de java que genera una matriz de 4 × 5 con números enteros introducidos por el usuario. El programa calcula y muestra la suma de todos sus elementos. |
+| [MayorMenor](Tema8/MayorMenor.java) | Programa de java que solicita los valores de una matriz de 3 × 4. Una vez completada, muestra el número mayor, el número menor y la posición (fila y columna) en la que se encuentran. |
+| [SumFilaColumna](Tema8/SumFilaColumna.java) | Programa de java que trabaja con una matriz de 4 × 4. calculara y mostrara la suma de cada fila, la suma de cada columna y la suma total de todos los elementos. |
+| [MatrizTranspuesta](Tema8/MatrizTranspuesta.java) | Programa de java que solicita una matriz de dimensiones 3 × 4 y genera su matriz transpuesta. |
+| [CalcularDiagonal](Tema8/CalcularDiagonal.java) | Programa de java que solicita una matriz cuadrada de 5 × 5. Calcular y muestra los elementos de la diagonal principal, los elementos de la diagonal secundaria y la suma de cada diagonal. |
+| [MatrizSimetrica](Tema8/MatrizSimetrica.java) | Programa de java que solicita una matriz cuadrada de dimensiones 4 × 4 y determina si es simétrica. |
+| [MatrizParesImpares](Tema8/MatrizParesImpares.java) | Programa de java que desarrolla un programa que genera una matriz de 5 × 5 con números aleatorios entre 1 y 100 y que muestra la cantidad de números pares, la cantidad de números impares y el porcentaje de números pares respecto al total. |
+| [MatrizMultiplicada](Tema8/MatrizMultiplicada.java) | Programa de java que permite introducir dos matrices de dimensiones 3 × 3 y calcula su producto matricial. |
+| [TresEnRaya](Tema8/TresEnRaya.java) | Programa de java que desarrolla una versión del juego tres en raya para dos jugadores utilizando una matriz de caracteres de 3 × 3. |
+| [MatrizNotas](Tema8/MatrizNotas.java) | Programa de java que utiliza una matriz bidimensional en la que las filas representen a los alumnos y las columnas a las asignaturas. |
+| [AsientosCine](Tema8/AsientosCine.java) | Programa de java que gestiona la reserva de asientos de una sala de cine mediante una matriz de 8 × 10. |
+| [GestionTemperatura](Tema8/GestionTemperatura.java) | Programa de java que utiliza una matriz tridimensional o una estructura de matrices que permite almacenar las temperaturas de tres ciudades durante siete días. |
+| [GestionAlmacen](Tema8/GestionAlmacen.java) | Programa de java que utiliza una matriz tridimensional para almacenar las unidades disponibles de 3 almacenes, cada uno con 4 estanterías y 5 productos diferentes. |
+| [EdificioIntelingente](Tema8/EdificioIntelingente.java) | Programa de java que gestiona la iluminación de un edificio de tres plantas, con cuatro habitaciones por planta y dos sensores de iluminación por habitación. |
 
 ## Proyecto de programacion de la primera evaluacion
 
