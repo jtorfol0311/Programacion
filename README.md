@@ -112,6 +112,13 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de Programaci
 | [CadenaVocales](Tema7/CadenaVocales.java) | Programa de java que lee una cadena y dice cuantas vocales hay. |
 | [CadenaMayusculas](Tema7/CadenaMayusculas.java) | Programa de java que lee una cadena y dice cuantas mayúsculas hay. |
 | [CadenaCesar](Tema7/CadenaCesar.java) | Programa de java que lee una cadena y la encripta sumando 3 al código ASCII de cada carácter. Muestra por pantalla. Usando un método para encriptar y otro para desencriptar. |
+| [VectorCaracteres](Tema7/VectorCaracteres.java) | Programa de java que contiene un vector de caracteres de 100 elementos que está cargado con vocales de manera aleatoria. Cuenta e imprime el número de veces que aparece cada vocal. |
+| [VectorEmpleados](Tema7/VectorEmpleados.java) | Programa de java que contiene un vector de 30 elementos que contiene los nombres de 30 empleados y otro de
+similares características con las horas trabajadas por cada uno de ellos. Si la hora se
+paga a 20 €, calcula e imprime lo que cobrará cada uno de ellos. |
+| [VectorEmpleadosMaxMin](Tema7/VectorEmpleadosMaxMin.java) | Programa de java que contiene los dos vectores anteriores y calcula el empleado que mas cobra y el que menos cobra. |
+| [TiendaComestibles](Tema7/TiendaComestible.java) | Programa de java que gestiona los datos de stock de una tienda de comestibles, que recoge el nombre del producto, precio, cantidad en stock. La tienda dispone de 10 productos distintos. |
+| [NotasClase](Tema7/NotasClase.java) | Programa de java que gestiona las notas de una clase de 20 alumnos de los cuales sabemos el nombre y la nota. |
 
 ## Proyecto de programacion de la primera evaluacion
 
