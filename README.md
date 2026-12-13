@@ -143,7 +143,7 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de Programaci
 | [AsientosCine](Tema8/AsientosCine.java) | Programa de java que gestiona la reserva de asientos de una sala de cine mediante una matriz de 8 × 10. |
 | [GestionTemperatura](Tema8/GestionTemperatura.java) | Programa de java que utiliza una matriz tridimensional o una estructura de matrices que permite almacenar las temperaturas de tres ciudades durante siete días. |
 | [GestionAlmacen](Tema8/GestionAlmacen.java) | Programa de java que utiliza una matriz tridimensional para almacenar las unidades disponibles de 3 almacenes, cada uno con 4 estanterías y 5 productos diferentes. |
-| [EdificioIntelingente](Tema8/EdificioIntelingente.java) | Programa de java que gestiona la iluminación de un edificio de tres plantas, con cuatro habitaciones por planta y dos sensores de iluminación por habitación. |
+| [EdificioInteligente](Tema8/EdificioInteligente.java) | Programa de java que gestiona la iluminación de un edificio de tres plantas, con cuatro habitaciones por planta y dos sensores de iluminación por habitación. |
 
 ## Proyecto de programacion de la primera evaluacion
 
